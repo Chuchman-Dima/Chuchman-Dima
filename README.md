@@ -1,19 +1,24 @@
 # Hi, I'm Dmytro 👋
 
-4th-year Computer Mathematics student at Taras Shevchenko National University of Kyiv, with a strong foundation in mathematics, probability, and statistics.
+**Data Analytics | SQL · Python · Power BI**
 
-I turn raw data into clear answers to business questions. I work with **SQL (PostgreSQL), Python (pandas), and Power BI**: cleaning and validating data, analyzing KPIs and trends, building dashboards, and presenting findings with practical recommendations. My projects cover e-commerce, retail sales, customer satisfaction, and market analytics.
+Computer Mathematics student at Taras Shevchenko National University of Kyiv (expected graduation: 2027).
 
-Looking for a **Junior Data Analyst** role (also open to Product Analytics and Marketing Analytics).
+I turn raw data into actionable business insights through SQL pipelines, data quality checks, KPI analysis, visualization, and statistical reasoning. My interests include business performance, customer behavior, product analytics, and marketing analytics.
 
-## Projects
+## Featured analytics projects
 
-| Project | What it does | Stack | Key result |
+| Project | Business question | Stack | Key finding |
 |---|---|---|---|
-| [**F&B Sales Analytics**](https://github.com/Chuchman-Dima/F-B-Sales-Revenue-Analytics) | Analyzes 53.8K receipts from three coffee shops: outlet comparison, monthly trends, hourly demand heatmap, product categories, loyalty program, payment methods, and basket analysis. Ends with business recommendations | Python, Pandas, NumPy, Matplotlib, Seaborn | April revenue fell 27.7%, driven by two of three outlets (SHOP003 −61%, SHOP002 −25%); 17:00–22:00 is the strongest period |
-| [**E-Commerce-Olist**](https://github.com/Chuchman-Dima/E-Commerce-Olist) | Analyzes the impact of delivery delays on customer satisfaction across ~99K orders. Includes SQL data pipeline, data quality checks, exploratory analysis, and Power BI dashboard | PostgreSQL, SQL, Python, Pandas | Average review score drops from 4.29 to 1.70 for deliveries delayed by 7+ days |
-| [**MarketScout**](https://github.com/Chuchman-Dima/MarketScout) | Analyzes ~100K used car listings, exploring pricing patterns, regional differences, market liquidity, and depreciation trends. Includes an interactive Power BI dashboard | Python, Pandas, Power BI, REST API, LightGBM | MAE $1,921, MAPE 15.75%, R² 0.92 |
-| [**Home-Credit-Default-Risk**](https://github.com/Chuchman-Dima/Home-Credit-Default-Risk) | Processes ~58M records across 7 relational tables, performs customer-level analysis, and identifies patterns associated with credit default risk | Python, Pandas, LightGBM, scikit-learn, SHAP | ROC-AUC 0.769 |
+| [**E-Commerce Olist**](https://github.com/Chuchman-Dima/E-Commerce-Olist) | How are delivery delays associated with customer satisfaction across 99K orders? | PostgreSQL, SQL, Python, pandas | Average review score: 4.29 for on-time delivery vs. 1.70 for delays over 7 days |
+| [**F&B Sales Analytics**](https://github.com/Chuchman-Dima/FB-Sales-Revenue-Analytics) | What drives revenue across three coffee shops, and what explains the April decline? | Python, pandas, NumPy, Matplotlib, Seaborn | Revenue fell 27.7% in April; the decline was driven by fewer transactions rather than lower average spending |
+| [**MarketScout**](https://github.com/Chuchman-Dima/MarketScout) | How can used-car listing data support market analysis and price estimation? | Python, REST API, Power BI, LightGBM, FastAPI | ~100K listings; MAE $1,921, MAPE 15.75%, R² 0.92 |
+| [**Revenue Forecast 7D**](https://github.com/Chuchman-Dima/Revenue-Forecast-7d) | Can first-day behavior help marketing teams estimate seven-day revenue earlier? | Python, pandas, CatBoost, LightGBM, SHAP | Channel-level WAPE 10.6% vs. 18.1% baseline on the held-out period |
+
+## Additional projects
+
+- [Home Credit Default Risk](https://github.com/Chuchman-Dima/Home-Credit-Default-Risk) — credit risk classification, relational feature engineering and SHAP; test ROC-AUC 0.769.
+- [Credit Scoring Task](https://github.com/Chuchman-Dima/Credit-Scoring-Task) — rule-based credit limit calculations and financial analysis using Python and PostgreSQL.
 
 ## Tech Stack
 
@@ -30,7 +35,7 @@ Looking for a **Junior Data Analyst** role (also open to Product Analytics and M
 - **SQL:** JOINs, CTEs, Subqueries, Window Functions, Aggregations
 - **Data Analysis:** Pandas, NumPy, Data Cleaning, Data Validation, Exploratory Data Analysis (EDA)
 - **BI & Data Visualization:** Power BI, Matplotlib, Seaborn
-- **Business & Product Analytics:** Cohort Analysis, User Behavior Analysis, Revenue Analysis, Customer Segmentation, KPI Tracking
+- **Business Analytics:** Revenue Analysis, Customer Segmentation, KPI Tracking; currently developing Product Analytics skills (funnels, cohorts, retention and experimentation)
 - **Statistics:** Descriptive Statistics, Hypothesis Testing, Correlation Analysis, A/B Testing Fundamentals
 - **Machine Learning (secondary):** Scikit-learn, LightGBM, CatBoost, XGBoost, SHAP
 - **Tools:** Git, Docker, Jupyter
